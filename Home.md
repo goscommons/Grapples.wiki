@@ -1,4 +1,3 @@
-Welcome to the Open-Design-Template wiki!
 # Grapples
 ![Grapples](https://github.com/goscommons/Grapples/blob/master/01_Hardware/Mechanical_Parts/images/Grapple.png)
 ## Purpose
