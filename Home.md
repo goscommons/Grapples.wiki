@@ -1,6 +1,6 @@
 Welcome to the Open-Design-Template wiki!
-# Grapple
-![Name of the machine](http://hdimages.org/wp-content/uploads/2017/03/placeholder-image1.gif)
+# Grapples
+![Grapples](https://github.com/goscommons/Grapples/blob/master/01_Hardware/Mechanical_Parts/images/Grapple.png)
 ## Purpose
 To be able to grab materials with a tractor/skidsteer. 
 ## How it works
