@@ -1,3 +1,3 @@
 # Here is we put a Bill of Materials (BOM), could be done in a table, but also with googleslides, using an iframe
-
+![](https://github.com/goscommons/Grapples/blob/master/04_Testing_Prototyping/Gmail%20-%20DiscountHydraulicHose.com%20Your%20Online%20Source%20for%20Hydraulic%20Hose%20%26%20Much%20More%20O.._.pdf)
 [Google Sheets BOM, using BOM dragon template](https://docs.google.com/spreadsheets/d/1a5PiWqH7QnC_cXBbuPDmHU6fIoCGbI60NHJA8lI2kRM/edit#gid=170551801)
